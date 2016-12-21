@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Eclipse-Setup**
+***
+
 # Getting Eclipse
 
 The recommended distribution of Eclipse for Zanata development is the [Eclipse IDE for Java EE Developers (Helios/3.6)](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/heliosr).
@@ -81,12 +85,12 @@ By default, Eclipse uses quite large fonts on Fedora. To override this and let E
     font_name="Sans Serif 8.5"
     }
     class "GtkWidget" style "eclin"
-    
+
     style "eclin2" {
     xthickness=1
     ythickness=1
     }
-    
+
     class "GtkButton" style "eclin2"
     class "GtkToolbar" style "eclin2"
     class "GtkPaned" style "eclin2"
@@ -107,7 +111,7 @@ To activate the new profile settings you will have to restart your console sessi
 
 ## Creating a launch icon on Fedora
 
-Create a file `eclipse-jee.desktop` in `/usr/local/share/applications/` with the following contents: 
+Create a file `eclipse-jee.desktop` in `/usr/local/share/applications/` with the following contents:
 
     [Desktop Entry]
     Encoding=UTF-8

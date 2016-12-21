@@ -1,3 +1,5 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+
 # Introduction
 
 Instead of re-compiling and re-deploying zanata.war after every change, you can test Zanata UI changes much more easily by using GWT DevMode in Eclipse.

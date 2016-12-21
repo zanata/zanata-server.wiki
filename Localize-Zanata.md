@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Localize-Zanata**
+***
+
 Zanata itself can be localized. At the moment it uses two different set of resources. One is used in JSF as plain java properties file. One is used in translation editor written in GWT as UTF8 properties. Zanata does not support multi project type in one single project therefore we need to create two separate projects for translating these two set of resources.
 
 ### JSF resources

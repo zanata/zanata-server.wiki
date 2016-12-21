@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Repositories**
+***
+
 Zanata's source code is divided between several repositories, all of which are available via https://github.com/zanata. This page assumes you are aware of the major components of Zanata, an overview of these is available at [[Architecture]]. For information on setting up a development environment for Zanata, see [[Developer-Guide]].
 
 Most of Zanata uses Maven for dependency and build management, and this page assumes that you are familiar with Maven concepts such as pom. A brief overview of Maven is available at http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html

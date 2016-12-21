@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Release-Process**
+***
+
 ## Release process for Zanata
 
 ### Release and deploy modules to Maven Central (not zanata-server) ###
@@ -45,7 +49,7 @@ Make sure you have the latest version (head) from the repository, and that you a
 
     git checkout integration/master # (git checkout release OR legacy if releasing from a branch)
 
-    # change maven.repo.local as appropriate, but best not to use your normal work repo 
+    # change maven.repo.local as appropriate, but best not to use your normal work repo
     git pull
     mvn -Dmaven.repo.local=$HOME/NotBackedUp/maven-central-release-repo \
       release:clean release:prepare release:perform &&

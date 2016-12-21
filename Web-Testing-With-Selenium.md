@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Web-Testing-With-Selenium**
+***
+
 1. [Introduction](https://github.com/zanata/zanata-server/wiki/Web-Testing-With-Selenium#introduction)
 2. [Glossary](https://github.com/zanata/zanata-server/wiki/Web-Testing-With-Selenium#glossary)
 3. [Prepare](https://github.com/zanata/zanata-server/wiki/Web-Testing-With-Selenium#prepare)

@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Localization-Workflow**
+***
+
 # Localization workflow with Zanata as translation tool.
 
 # Requirements
@@ -32,7 +36,7 @@
 
 1. FIXME: Import PO/POT files to Zanata server:
 
-    $ flies-publican uploadpo 
+    $ flies-publican uploadpo
 
 1. Translate on Flies UI.
 1. FIXME: Export PO/POT flies from Zanata server:

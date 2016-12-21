@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Rest-API-Terminology**
+***
+
 # Translations of REST api terms
 
 These DTOs all provide different views of a document (HDocument in our domain model):

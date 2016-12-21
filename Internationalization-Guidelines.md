@@ -1,3 +1,6 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Internationalization-Guidelines**
+***
 
 This information may be outdated: please see [[Localize-Zanata]].
 
@@ -21,7 +24,7 @@ Here are the steps of internationalization on Flies (GWT):
 - Set up the list of locales to be supported by adding the followings in package "org.fedorahosted.flies.webtrans"/Application.gwt.xml, between <module> </module>. This is just an example, you can add more locale by changing value in extend-property tag:
       <!-- English language, independent of country -->
       <extend-property name="locale" values="en"/>
-    
+
       <!-- Set default locale to be "en" -->
       <set-property name="locale" value="en" />
 - Locate all strings specified in a .java file that will be set for the GWT widgets.

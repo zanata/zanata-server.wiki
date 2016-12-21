@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Database-Setup**
+***
+
 **Zanata has been thoroughly tested against MySQL 5.5 and the Zanata team therefore recommends that you install and use this version with Zanata. Zanata is known to work with with MariaDB however.**
 
 # Install MySQL
@@ -13,11 +17,11 @@
 - Then, untar/unzip it and extract the **jar** file.
 - Copy the **jar** file into `$JBOSS_HOME/standalone/deployments`.
 
-  Or 
+  Or
 - Download through Maven. Jar file will be in ~/.m2/repository/mysql/mysql-connector-java/5.1.9/mysql-connector-java-5.1.9.jar
 
   Or
-- run `yum install mysql-connector-java`. 
+- run `yum install mysql-connector-java`.
 - create shortcut `sudo ln -sf /usr/share/java/mysql-connector-java.jar $JBOSS_HOME/standalone/deployments/mysql-connector-java.jar`
 
 # Setup for Zanata

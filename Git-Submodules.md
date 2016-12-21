@@ -1,3 +1,6 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+***
+
 # How to deal with Zanata's multiple git repos
 
 # Introduction

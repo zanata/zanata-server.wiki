@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Developer-Guide**
+***
+
 # Development tools
 
 - Java Development Kit (JDK) 1.8 (starting from Zanata 3.8)

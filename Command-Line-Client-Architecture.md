@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Command-Line-Client-Architecture**
+***
+
 The Command-Line Client shares much of its code with the Maven Plugin, but uses a different mechanism to invoke command classes.
 
 It is recommended to understand the concept of a Command and an Options object in Zanata before continuing. See [[Client Command Architecture]].

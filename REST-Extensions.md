@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/REST-Extensions**
+***
+
 # REST Extension examples
 
 # For Resource and `ResourceMeta`

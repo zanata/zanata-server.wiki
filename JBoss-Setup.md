@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/JBoss-Setup**
+***
+
 # WARNING
 
 The supported app servers are currently WildFly 9.0.x. and EAP 6.4.
@@ -21,7 +25,7 @@ $ yum -y install jbossas-standalone
 
 ```
 
-This way of installing will place JBoss files under 
+This way of installing will place JBoss files under
 * /usr/share/jbossas (JBOSS_HOME)
 * /etc/jbossas
 * /var/lib/jbossas (shortcuts in /usr/share/jbossas)

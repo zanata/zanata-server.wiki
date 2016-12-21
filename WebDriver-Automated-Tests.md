@@ -1,9 +1,13 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/WebDriver-Automated-Tests**
+***
+
 You can see examples under functional-test module.
 
-##### What is Selenium Web Driver? 
+##### What is Selenium Web Driver?
 [Introduction](http://docs.seleniumhq.org/projects/webdriver/)
 
-##### Why do we use it? 
+##### Why do we use it?
 WebDriver is a great solution to write and maintain test code. It integrates well into maven build life cycle.
 You can find more information [here](http://docs.seleniumhq.org/docs/03_webdriver.jsp).
 

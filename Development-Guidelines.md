@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Development-Guidelines**
+***
+
 (DRAFT)
 
 These guidelines should be kept in mind when developing Zanata, and when reviewing changes (pull requests) for Zanata.

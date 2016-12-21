@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Where-is-the-code-for-x%3F**
+***
+
 Purpose: locate the code for a component or feature of Zanata.
 
 # Project Locations

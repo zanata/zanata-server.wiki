@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Maven-Plugin-Architecture**
+***
+
 The Zanata Maven Plugin uses the Maven Plugin API to implement a plugin that can be incorporated into Maven workflows or used as a standalone command-line application (but still requiring a working Maven installation). The plugin is essentially a wrapper that handles invocation and argument handling, then passes control to classes in the `zanata-client-commands` project.
 
 An introduction to Maven Plugins can be found at [Apache Maven Project - Guide to Developing Java Plugins](http://maven.apache.org/guides/plugin/guide-java-plugin-development.html).

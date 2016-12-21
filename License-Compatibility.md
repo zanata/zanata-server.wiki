@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/License-Compatibility**
+***
+
 A quick-reference for developers checking whether a library can be linked/copied in Zanata under the current license.
 
 ### Disclaimer
@@ -57,4 +61,3 @@ source: http://www.gnu.org/licenses/quick-guide-gplv3.html#new-compatible-licens
 [![License compatibility according to David Wheeler, 2007](http://www.dwheeler.com/essays/floss-license-slide-image.png)](http://www.dwheeler.com/essays/floss-license-slide.html)
 
 source: http://www.dwheeler.com/essays/floss-license-slide.html
-

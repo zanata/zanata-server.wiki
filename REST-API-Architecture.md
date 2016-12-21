@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/REST-API-Architecture**
+***
+
 The REST API uses RESTEasy and other libraries, and shares some components with the Maven Plugin and Command-Line Client.
 
 Each REST endpoint is mapped to one or more methods in a Java class. This page will use the project endpoint as an example.

@@ -1,4 +1,6 @@
-
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Writing-WebDriver-Tests**
+***
 
 ## TestCase
 This will be an ever-evolving example along with our test quality and design decisions / improvements.
@@ -44,7 +46,7 @@ public class MyTest extends ZanataTestCase {
         assertThat(myPage.getPageErrors()).contains(errorMessage)
                 .as("The page error is displayed");
     }
-        
+
 }
 ```
 ### Description
@@ -265,7 +267,7 @@ public class BadUsernameTest extends ZanataTestCase {
         assertThat(myRegisterPage.getPageErrors()).contains(errorMessage)
                 .as("The user name invalid error is displayed");
     }
-        
+
 }
 ```
 This will run the three DataPoints throught the junit @Test extension @Theory and, if any were to fail, stop immediately.

@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Working-With-Maven**
+***
+
 # Installing Maven on Fedora
 
 Download Maven from http://maven.apache.org/download.cgi.  Version 3.0.x is recommended.
@@ -134,7 +138,7 @@ If you need to allocate the ports directly (or you want to add a new port), see 
 
 ### Exploded deployment to local JBoss server
 
-In maven settings.xml, insert `<jboss.home>` tag 
+In maven settings.xml, insert `<jboss.home>` tag
 ```
 <profile>
    <id>default</id>

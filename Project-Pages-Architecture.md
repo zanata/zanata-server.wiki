@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Project-Pages-Architecture**
+***
+
 Zanata's project pages use Seam components, JSF and RichFaces. The code that contributes to the rendering of a single page is often spread across a number of layout and code files. Most pages are based on a template, have transitions and additional parameters defined in a configuration file, and retrieve values from several Java classes (Seam components), as well as localized text strings defined in a properties file. Due to URL rewriting and nesting of page components, locating the code for a specific page can take a few steps.
 
 The examples below are all based around the project list page at ```<server>/project/list```, which is built from xhtml page ```/zanata-war/src/main/webapp/project/home.xhtml```
@@ -46,7 +50,7 @@ Seam components are Java classes that can be referenced in Seam pages using Expr
 Continuing with the project list example, we can find the code in ```/project/home.xhtml``` that specifies that the project list table should be rendered and where to retrieve the data:
 
 ```xml
-  <rich:dataTable id="projectList" 
+  <rich:dataTable id="projectList"
                   rows="#{projectAction.pageSize}"
                   value="#{projectAction.projectPagedListDataModel}"
                   var="project">
@@ -55,7 +59,7 @@ Continuing with the project list example, we can find the code in ```/project/ho
           <s:link id="project" styleClass="table_link"
                   value="#{project.name}" propagation="none"
                   view="/project/project.xhtml"
-                  rendered="#{project.status == 'ACTIVE'}"> 
+                  rendered="#{project.status == 'ACTIVE'}">
               <f:param name="slug" value="#{project.slug}"/>
           </s:link>
           ...
@@ -65,7 +69,7 @@ Continuing with the project list example, we can find the code in ```/project/ho
           <h:outputText value="#{project.description}" />
       </rich:column>
       ...
-  </rich:dataTable> 
+  </rich:dataTable>
 ```
 
 Notice expressions such as `#{projectAction.pageSize}`, `#{project.name}` and `#{messages['jsf.Description']}` which all use EL and refer to seam components. These EL expressions give the return value from ProjectAction.getPageSize(), the return value of HProject.getName() for each project shown on the page, and a text string from ```zanata-war/src/main/resources/messages.properties```, respectively.
@@ -94,5 +98,5 @@ e.g. to find ```projectAction``` I can search for ```@Name("projectAction")``` a
 ```bash
   [damason@damason zanata]$ grep '@Name("projectAction")' **/*.java
   zanata-war/src/main/java/org/zanata/action/ProjectAction.java:@Name("projectAction")
-  [damason@damason zanata]$ 
+  [damason@damason zanata]$
 ```

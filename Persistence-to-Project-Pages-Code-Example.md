@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Persistence-to-Project-Pages-Code-Example**
+***
+
 This example demonstrates the addition of a simple string property to a persisted entity, including the necessary database update, changes to the entity, and update of JSF pages for input and display of the new property. The property is a URL pointing to a human-readable version of the project source (external to Zanata, such as in the project's version control system), that can be set by a project maintainer and will be displayed on the project's page in Zanata.
 
 This example is of a field that was actually added to the Zanata server. The diff in the Zanata code-base can be viewed on github: [commit: add URL for human-readable source as a new property of HProject, including UI changes ](https://github.com/zanata/zanata/commit/4c4ca9e4d08d4315edb2bf669f0cc01a87eeb705).
@@ -86,7 +90,7 @@ Another translatable string is added for the label:
     jsf.viewSourceFiles=View source files
     ...
 
-And the property display is added: 
+And the property display is added:
 
     zanata-war/src/main/webapp/project/project.xhtml
     ...

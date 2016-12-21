@@ -1,3 +1,7 @@
+# **IMPORTANT: Zanata's wiki has moved to https://github.com/zanata/zanata-platform/wiki**
+**New link: https://github.com/zanata/zanata-platform/wiki/Security-advisories**
+***
+
 This page lists all security vulnerabilities fixed in Zanata. Each vulnerability is assigned a security impact rating on a four-point scale (low, moderate, important and critical). The versions that are affected by each vulnerability are also listed.
 
 ## [CRITICAL] [CVE-2015-0279](https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2015-0279) RichFaces: Remote Command Execution via insufficient EL parameter sanitization
